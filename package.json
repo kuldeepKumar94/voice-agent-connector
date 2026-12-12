@@ -1,0 +1,23 @@
+{
+  "name": "voice-agent-connector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/main.js",
+    "simulate": "node dist/src/simulate.js",
+    "test": "tsc && node --test dist/test/server.test.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.0.2"
+  }
+}
